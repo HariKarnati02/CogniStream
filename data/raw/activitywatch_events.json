@@ -1,0 +1,20 @@
+[
+    {
+        "developer": "Hari",
+        "application": "VS Code",
+        "activity": "Coding",
+        "duration_minutes": 60
+    },
+    {
+        "developer": "Hari",
+        "application": "Chrome",
+        "activity": "Research",
+        "duration_minutes": 25
+    },
+    {
+        "developer": "Hari",
+        "application": "VS Code",
+        "activity": "Debugging",
+        "duration_minutes": 30
+    }
+]
