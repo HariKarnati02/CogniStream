@@ -39,18 +39,18 @@
         "source": "ActivityWatch",
         "developer": "Hari",
         "activity": "Coding",
-        "timestamp": null
+        "timestamp": "2026-12-23 09:00:00"
     },
     {
         "source": "ActivityWatch",
         "developer": "Hari",
         "activity": "Research",
-        "timestamp": null
+        "timestamp": "2026-12-23 10:00:00"
     },
     {
         "source": "ActivityWatch",
         "developer": "Hari",
         "activity": "Debugging",
-        "timestamp": null
+        "timestamp": "2026-12-23 11:00:00"
     }
 ]

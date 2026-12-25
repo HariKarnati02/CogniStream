@@ -1,0 +1,74 @@
+[
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "PushEvent",
+        "timestamp": "2026-11-30T08:37:27Z",
+        "hour": 8,
+        "day": "Monday"
+    },
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "CreateEvent",
+        "timestamp": "2026-11-28T09:05:26Z",
+        "hour": 9,
+        "day": "Saturday"
+    },
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "PushEvent",
+        "timestamp": "2026-11-28T09:36:27Z",
+        "hour": 9,
+        "day": "Saturday"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 12",
+        "timestamp": "2026-12-23 09:00:00",
+        "hour": 9,
+        "day": "Wednesday"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 8",
+        "timestamp": "2026-12-23 10:00:00",
+        "hour": 10,
+        "day": "Wednesday"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 5",
+        "timestamp": "2026-12-23 11:00:00",
+        "hour": 11,
+        "day": "Wednesday"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Coding",
+        "timestamp": "2026-12-23 09:00:00",
+        "hour": 9,
+        "day": "Wednesday"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Research",
+        "timestamp": "2026-12-23 10:00:00",
+        "hour": 10,
+        "day": "Wednesday"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Debugging",
+        "timestamp": "2026-12-23 11:00:00",
+        "hour": 11,
+        "day": "Wednesday"
+    }
+]

@@ -1,3 +1,4 @@
+
 import json
 import os
 
@@ -7,19 +8,22 @@ activity_data = [
         "developer": "Hari",
         "application": "VS Code",
         "activity": "Coding",
-        "duration_minutes": 60
+        "duration_minutes": 60,
+        "timestamp": "2026-12-23 09:00:00"
     },
     {
         "developer": "Hari",
         "application": "Chrome",
         "activity": "Research",
-        "duration_minutes": 25
+        "duration_minutes": 25,
+        "timestamp": "2026-12-23 10:00:00"
     },
     {
         "developer": "Hari",
         "application": "VS Code",
         "activity": "Debugging",
-        "duration_minutes": 30
+        "duration_minutes": 30,
+        "timestamp": "2026-12-23 11:00:00"
     }
 ]
 

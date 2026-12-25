@@ -1,0 +1,56 @@
+[
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "PushEvent",
+        "timestamp": "2026-11-30T08:37:27Z"
+    },
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "CreateEvent",
+        "timestamp": "2026-11-28T09:05:26Z"
+    },
+    {
+        "source": "GitHub",
+        "developer": "HariKarnati02",
+        "activity": "PushEvent",
+        "timestamp": "2026-11-28T09:36:27Z"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 12",
+        "timestamp": "2026-12-23 09:00:00"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 8",
+        "timestamp": "2026-12-23 10:00:00"
+    },
+    {
+        "source": "Slack",
+        "developer": "Hari",
+        "activity": "Messages sent: 5",
+        "timestamp": "2026-12-23 11:00:00"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Coding",
+        "timestamp": "2026-12-23 09:00:00"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Research",
+        "timestamp": "2026-12-23 10:00:00"
+    },
+    {
+        "source": "ActivityWatch",
+        "developer": "Hari",
+        "activity": "Debugging",
+        "timestamp": "2026-12-23 11:00:00"
+    }
+]

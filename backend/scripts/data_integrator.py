@@ -32,12 +32,13 @@ for event in slack_data:
     })
 
 # Standardize ActivityWatch data
+# Standardize ActivityWatch data
 for event in activity_data:
     unified_data.append({
         "source": "ActivityWatch",
         "developer": event["developer"],
         "activity": event["activity"],
-        "timestamp": None
+        "timestamp": event["timestamp"]
     })
 
 # Save standardized data
