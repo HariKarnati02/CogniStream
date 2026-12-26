@@ -26,3 +26,14 @@ To analyze developer activities and provide useful insights into productivity, i
 
 ### Project Goal
 To identify factors that interrupt developers' focused work and provide useful analytics to improve developer productivity.
+
+
+## Day 5 - Developer Activity Analysis
+
+- Loaded feature-engineered developer activity data.
+- Counted total developer activities.
+- Analyzed activity types using Counter.
+- Calculated activity distribution percentages.
+- Analyzed source-wise activity counts.
+- Generated activity analysis report.
+- Saved results in data/processed/activity_analysis.json.
