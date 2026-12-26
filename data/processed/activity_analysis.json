@@ -1,0 +1,18 @@
+{
+    "total_activities": 9,
+    "activity_counts": {
+        "PushEvent": 2,
+        "CreateEvent": 1,
+        "Messages sent: 12": 1,
+        "Messages sent: 8": 1,
+        "Messages sent: 5": 1,
+        "Coding": 1,
+        "Research": 1,
+        "Debugging": 1
+    },
+    "source_counts": {
+        "GitHub": 3,
+        "Slack": 3,
+        "ActivityWatch": 3
+    }
+}
