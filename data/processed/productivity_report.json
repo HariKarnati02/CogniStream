@@ -1,0 +1,12 @@
+{
+    "activity_time": {
+        "Coding": 60,
+        "Research": 25,
+        "Debugging": 30
+    },
+    "total_focus_time": 115,
+    "coding_time": 60,
+    "research_time": 25,
+    "debugging_time": 30,
+    "productivity_score": 52.17
+}
