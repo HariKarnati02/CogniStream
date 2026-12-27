@@ -37,3 +37,15 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Analyzed source-wise activity counts.
 - Generated activity analysis report.
 - Saved results in data/processed/activity_analysis.json.
+
+## Day 6 - Developer Productivity Metrics
+
+- Loaded ActivityWatch developer activity data.
+- Calculated activity-wise time.
+- Calculated coding time.
+- Calculated research time.
+- Calculated debugging time.
+- Calculated total focus time.
+- Calculated productivity score.
+- Generated productivity report.
+- Saved results in data/processed/productivity_report.json.
