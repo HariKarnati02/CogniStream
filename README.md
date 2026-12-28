@@ -49,3 +49,15 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Calculated productivity score.
 - Generated productivity report.
 - Saved results in data/processed/productivity_report.json.
+
+## Day 7 - Developer Focus and Distraction Analysis
+
+- Loaded ActivityWatch developer activity data.
+- Identified focus activities.
+- Identified distraction activities.
+- Calculated total focus time.
+- Calculated total distraction time.
+- Calculated focus percentage.
+- Calculated distraction percentage.
+- Generated focus analysis report.
+- Saved results in data/processed/focus_analysis.json.
