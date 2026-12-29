@@ -61,3 +61,16 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Calculated distraction percentage.
 - Generated focus analysis report.
 - Saved results in data/processed/focus_analysis.json.
+## Day 8 - ClickHouse Database Integration
+
+- Installed and configured ClickHouse using Docker.
+- Created the CogniStream database.
+- Created the developer_activities table.
+- Connected Python with ClickHouse using clickhouse-connect.
+- Loaded feature-engineered developer activity data.
+- Inserted 9 developer activity records into ClickHouse.
+- Verified database records using SQL queries.
+- Stored database credentials securely using environment variables and a .env file.
+- Updated Python scripts for database connection and data insertion.
+
+**Outcome:** Successfully integrated ClickHouse with the CogniStream Python backend and stored developer activity data in the database.
