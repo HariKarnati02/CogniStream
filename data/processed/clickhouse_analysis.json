@@ -1,0 +1,23 @@
+{
+    "activity_analysis": {
+        "Messages sent: 8": 1,
+        "Messages sent: 12": 1,
+        "CreateEvent": 1,
+        "Coding": 1,
+        "Debugging": 1,
+        "Messages sent: 5": 1,
+        "PushEvent": 2,
+        "Research": 1
+    },
+    "source_analysis": {
+        "Slack": 3,
+        "ActivityWatch": 3,
+        "GitHub": 3
+    },
+    "hour_analysis": {
+        "8": 1,
+        "9": 4,
+        "10": 2,
+        "11": 2
+    }
+}
