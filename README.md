@@ -74,3 +74,17 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Updated Python scripts for database connection and data insertion.
 
 **Outcome:** Successfully integrated ClickHouse with the CogniStream Python backend and stored developer activity data in the database.
+
+## Day 9 - ClickHouse Data Analysis
+
+- Started the ClickHouse Docker container.
+- Retrieved developer activity records from ClickHouse.
+- Performed activity-wise analysis using SQL.
+- Performed source-wise analysis for GitHub, Slack and ActivityWatch.
+- Performed hour-wise developer activity analysis.
+- Connected Python with ClickHouse for automated analysis.
+- Generated activity analysis results using Python.
+- Saved the analysis report as clickhouse_analysis.json.
+- Verified the generated JSON report.
+
+**Outcome:** Successfully performed SQL and Python-based analysis on developer activity data and generated a JSON analysis report.
