@@ -101,3 +101,18 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Successfully retrieved developer activity data through FastAPI.
 
 **Outcome:** Successfully developed a FastAPI backend connected to ClickHouse for retrieving and analyzing developer activity data.
+
+## Day 11 - React Frontend Development
+
+- Installed Node.js and npm.
+- Created a React application using Vite.
+- Designed a modern developer analytics dashboard.
+- Styled the dashboard using CSS.
+- Configured CORS in the FastAPI backend.
+- Recreated the Python virtual environment using Python 3.11.2.
+- Connected the React frontend with FastAPI.
+- Retrieved developer activity data from ClickHouse through API endpoints.
+- Displayed 9 developer activity records on the dashboard.
+- Integrated productivity and focus activity information.
+
+**Outcome:** Successfully developed a React-based CogniStream dashboard connected to FastAPI and ClickHouse, displaying real developer activity data.
