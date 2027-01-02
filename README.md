@@ -116,3 +116,16 @@ To identify factors that interrupt developers' focused work and provide useful a
 - Integrated productivity and focus activity information.
 
 **Outcome:** Successfully developed a React-based CogniStream dashboard connected to FastAPI and ClickHouse, displaying real developer activity data.
+
+## Day 12 - Data Visualization Using Recharts
+
+- Installed the Recharts library in the React frontend.
+- Created an Activity Distribution Pie Chart.
+- Developed a Source-wise Activity Bar Chart.
+- Connected chart components with the FastAPI backend.
+- Retrieved real developer activity data from ClickHouse.
+- Displayed GitHub, Slack and ActivityWatch activity counts.
+- Added responsive CSS styling for chart layouts.
+- Tested and verified both charts in the dashboard.
+
+**Outcome:** Successfully integrated interactive data visualizations into the CogniStream dashboard using Recharts and real developer activity data.
